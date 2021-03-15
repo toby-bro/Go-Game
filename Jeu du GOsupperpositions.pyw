@@ -34,14 +34,14 @@ Lborder = []
 
 def blanccommence():
     global c, feninit
-    print('oui')
+
     c = 0
     feninit.destroy()
 
 
 def noircommence():
     global c, feninit
-    print('non')
+
     c = 1
     feninit.destroy()
 
@@ -126,7 +126,6 @@ def gestion_clic(event):
     coordox=e/35
     coordoy=f/35
     coordo=round(100*coordox+coordoy,0)
-    print('ENd=',end)
     if coordo in Lw:
         a='blip'
     elif coordo in Lb:
@@ -171,7 +170,7 @@ def gestion_clic(event):
 
 
 def vie_pion():
-    print(" ")
+
 
     global Lw,Lb,i,Lsupp,L1,L2,j,Lborder
     i=0
@@ -184,7 +183,7 @@ def vie_pion():
     else:
         L1=Lw+list(Lborder)
         L2=Lb
-    print(L2)
+
         
     Lcheck=[]
     Lsupp=[]
